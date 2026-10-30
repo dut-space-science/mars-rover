@@ -1,0 +1,434 @@
+1
+00:00:00,000 --> 00:00:05,653
+Good morning, everyone. We are the Exploratory
+Rover Team from the Durban University of Technology,
+
+2
+00:00:05,703 --> 00:00:10,270
+and we are glad to be here at the fifth
+annual Space Science and CNS Symposium.
+
+3
+00:00:10,770 --> 00:00:14,893
+Over the next ten minutes we will show
+you what we have built, what we learnt,
+
+4
+00:00:14,943 --> 00:00:16,880
+and where we want to take it next.
+
+5
+00:00:17,830 --> 00:00:22,164
+It starts with a dream. We want to
+explore the Moon, Mars and the unknown.
+
+6
+00:00:22,214 --> 00:00:24,740
+We want to go where humans cannot yet go.
+
+7
+00:00:25,240 --> 00:00:28,184
+There is an old saying that curiosity killed the cat.
+
+8
+00:00:28,234 --> 00:00:32,193
+We prefer the second half: satisfaction
+brought it back, with nine lives.
+
+9
+00:00:32,243 --> 00:00:36,710
+Every rebuild and every failed test on this
+project has cost us one of those lives.
+
+10
+00:00:37,210 --> 00:00:39,720
+We have started this journey. This is where we are.
+
+11
+00:00:40,670 --> 00:00:44,391
+So why did we enter Cars4Mars? Because we know ourselves.
+
+12
+00:00:44,441 --> 00:00:49,420
+Students drift. We chase perfection, our
+scope creeps, and our deadlines slip.
+
+13
+00:00:49,920 --> 00:00:52,480
+So we built structure around our weaknesses.
+
+14
+00:00:52,530 --> 00:00:54,933
+We borrowed a deadline from someone else.
+
+15
+00:00:54,983 --> 00:00:59,630
+The competition gave us fixed deadlines, a
+fixed scope, exposure, and a working MVP.
+
+16
+00:01:00,130 --> 00:01:03,760
+My colleague will take you through
+the competition and the rover.
+
+17
+00:01:05,410 --> 00:01:09,804
+Cars4Mars is the African Rover
+Challenge, and it has two stages.
+
+18
+00:01:09,854 --> 00:01:14,630
+The Launch stage was online: a
+strategy report, a final design report,
+
+19
+00:01:14,680 --> 00:01:17,614
+a demonstration video and a presentation.
+
+20
+00:01:17,664 --> 00:01:21,360
+Those reports forced real planning and scope control.
+
+21
+00:01:21,860 --> 00:01:26,754
+The Mars stage was in person at
+SANSA Hartebeesthoek on 19 September.
+
+22
+00:01:26,804 --> 00:01:32,160
+Mission 1 was traversal: driving the
+rover remotely over a Mars-like course.
+
+23
+00:01:32,210 --> 00:01:37,170
+Mission 2 was AI and autonomy: detect
+objects and navigate on its own.
+
+24
+00:01:37,670 --> 00:01:38,971
+Look at those tasks.
+
+25
+00:01:39,021 --> 00:01:44,686
+Driving remotely, detecting objects and navigating
+alone are exactly what any exploration rover must do.
+
+26
+00:01:44,736 --> 00:01:46,660
+They are also what a mine needs.
+
+27
+00:01:47,610 --> 00:01:53,902
+It took a multidisciplinary team: mechanical, power
+and electronics, software and AI, and documentation.
+
+28
+00:01:53,952 --> 00:01:57,880
+Each discipline owns part of the
+machine and part of the story.
+
+29
+00:01:58,830 --> 00:02:04,721
+And here it is. One: six wheels with independent
+drive, on a rocker-bogie inspired suspension.
+
+30
+00:02:04,771 --> 00:02:08,820
+Two: wireless control from up to
+80 metres, with a live camera.
+
+31
+00:02:08,870 --> 00:02:13,572
+Three: AI object detection for a hammer,
+a tennis ball and a traffic cone.
+
+32
+00:02:13,622 --> 00:02:16,780
+Four: an onboard container for carrying objects.
+
+33
+00:02:17,280 --> 00:02:21,070
+The point for you is the second one. The
+operator stays at a distance from the hazard.
+
+34
+00:02:22,020 --> 00:02:25,464
+All of it was designed, built
+and repaired by us, in-house.
+
+35
+00:02:25,514 --> 00:02:28,690
+It is modular, so when something breaks we can fix it.
+
+36
+00:02:29,640 --> 00:02:31,774
+This is what we took to Hartebeesthoek.
+
+37
+00:02:31,824 --> 00:02:36,386
+A web control app to drive the rover wirelessly,
+with a live camera feed up to 80 metres.
+
+38
+00:02:36,436 --> 00:02:40,269
+For the AI mission, detection of the
+hammer, the tennis ball and the cone,
+
+39
+00:02:40,319 --> 00:02:42,550
+plus colour detection on the live stream.
+
+40
+00:02:43,050 --> 00:02:45,846
+We went from a working prototype toward a reliable rover.
+
+41
+00:02:45,896 --> 00:02:46,840
+That is Phase 1.
+
+42
+00:02:47,790 --> 00:02:51,677
+We learnt that a promising design
+must be backed by reliable execution.
+
+43
+00:02:51,727 --> 00:02:52,700
+Three lessons.
+
+44
+00:02:53,200 --> 00:02:58,350
+Reliability: our services now restart on their
+own and a WiFi watchdog keeps the link up,
+
+45
+00:02:58,400 --> 00:03:00,430
+so one fault does not end a run.
+
+46
+00:03:00,930 --> 00:03:04,416
+Integration and testing: our control
+app only broke on a real phone,
+
+47
+00:03:04,466 --> 00:03:08,000
+and the software and firmware had
+to agree a written serial protocol.
+
+48
+00:03:08,500 --> 00:03:11,370
+Scope: we dropped the joystick for simple drive buttons,
+
+49
+00:03:11,420 --> 00:03:14,290
+and trimmed detection settings so we could ship on time.
+
+50
+00:03:14,790 --> 00:03:16,820
+Which brings us to what is next.
+
+51
+00:03:17,770 --> 00:03:21,159
+A Mars rover has to explore terrain nobody has mapped.
+
+52
+00:03:21,209 --> 00:03:25,000
+It is driven from far away. It
+has to spot things on its own.
+
+53
+00:03:25,500 --> 00:03:29,994
+A mine has the same three problems:
+tunnels and pit walls that are unsurveyed,
+
+54
+00:03:30,044 --> 00:03:34,970
+hazards a person should not stand next to,
+and areas that are slow or unsafe to reach.
+
+55
+00:03:35,470 --> 00:03:42,164
+We want to be straight with you. We are a student
+prototype with potential for inspection and surveying.
+
+56
+00:03:42,214 --> 00:03:48,540
+We are not a proven mining solution. That is exactly
+why Phase 1 is about reliability and testing.
+
+57
+00:03:49,490 --> 00:03:53,440
+How much of your inspection work still
+needs a person in a hazardous space?
+
+58
+00:03:53,940 --> 00:03:56,194
+Tunnels and stopes that need inspection.
+
+59
+00:03:56,244 --> 00:04:00,450
+Pit walls and stockpiles to survey. Ground
+that is unstable or unsafe to enter.
+
+60
+00:04:00,950 --> 00:04:04,533
+In 2024, 42 people lost their
+lives on South African mines.
+
+61
+00:04:04,583 --> 00:04:07,608
+That is the lowest on record, and it is still 42.
+
+62
+00:04:07,658 --> 00:04:10,738
+We are not saying a rover would have changed that.
+
+63
+00:04:10,788 --> 00:04:14,260
+We are saying this is where people should not have to go.
+
+64
+00:04:15,210 --> 00:04:18,724
+This is Rover 2.0. Six sprung wheels for rough ground.
+
+65
+00:04:18,774 --> 00:04:24,190
+A sampling arm with containers on deck. A
+sensor mast with cameras and a dish antenna.
+
+66
+00:04:24,240 --> 00:04:27,160
+Deployable solar panels for longer missions.
+
+67
+00:04:27,660 --> 00:04:31,370
+Several of these decisions come straight
+from the lessons we just told you about.
+
+68
+00:04:31,870 --> 00:04:34,140
+To be clear: this is designed, not yet built.
+
+69
+00:04:35,090 --> 00:04:38,640
+Here is how we get there, in three
+phases, each earning the next.
+
+70
+00:04:39,140 --> 00:04:41,212
+Phase 1: build and validate.
+
+71
+00:04:41,262 --> 00:04:48,328
+Build Rover 2.0 in stages, with reliable drive and
+power, stronger remote control, better AI and navigation,
+
+72
+00:04:48,378 --> 00:04:50,450
+and realistic field testing.
+
+73
+00:04:50,950 --> 00:04:56,900
+Phase 2: remote inspection and surveying, with
+mapping and sensing, and extended missions.
+
+74
+00:04:57,400 --> 00:05:01,910
+Phase 3: sampling, with sampling
+tools and a composition sensor.
+
+75
+00:05:02,410 --> 00:05:05,532
+Each phase ends with a field test before the next begins.
+
+76
+00:05:05,582 --> 00:05:08,200
+Phase 1 is a low-risk, clearly measurable step.
+
+77
+00:05:09,150 --> 00:05:15,349
+The same rugged mobility, autonomy, remote operation
+and sensing serves two worlds: exploration in space,
+
+78
+00:05:15,399 --> 00:05:18,220
+and remote inspection and surveying on Earth.
+
+79
+00:05:18,720 --> 00:05:22,791
+We will keep the claim small. Pilot
+data will validate the next claims.
+
+80
+00:05:22,841 --> 00:05:26,430
+And we will keep the deadline
+discipline we learnt on slide 3.
+
+81
+00:05:27,380 --> 00:05:31,090
+So what do we need first? Not cash.
+Working tools, space and materials.
+
+82
+00:05:31,590 --> 00:05:34,946
+Working tools: soldering, measuring and hand tools.
+
+83
+00:05:34,996 --> 00:05:39,068
+A lab and workshop space: a bench,
+storage and a charging area.
+
+84
+00:05:39,118 --> 00:05:42,833
+3D printing: a printer and filament for parts and spares.
+
+85
+00:05:42,883 --> 00:05:46,955
+Compute and sensors: cameras,
+boards and sensors for Rover 2.0.
+
+86
+00:05:47,005 --> 00:05:50,660
+And a test ground: rough terrain to drive and detect on.
+
+87
+00:05:51,610 --> 00:05:56,358
+This work is also research, and students
+are already working on parts of it.
+
+88
+00:05:56,408 --> 00:06:00,396
+A robotic arm for Phase 3 sampling.
+Map navigation for Phase 2.
+
+89
+00:06:00,446 --> 00:06:04,551
+Smart energy management for longer
+missions on solar and battery.
+
+90
+00:06:04,601 --> 00:06:08,237
+A local server, Sovren, so data stays on our own network.
+
+91
+00:06:08,287 --> 00:06:14,440
+And RF communication, a stronger control link than
+today's 80 metres, with our lecturers' expertise.
+
+92
+00:06:14,940 --> 00:06:17,690
+If you work in any of these
+areas, please come and talk to us.
+
+93
+00:06:18,640 --> 00:06:23,870
+Let us build South Africa's next rover, and
+the tools for safer exploration, together.
+
+94
+00:06:24,370 --> 00:06:27,892
+You can reach us at the DUT Space
+Science and CNS Research Centre.
+
+95
+00:06:27,942 --> 00:06:30,720
+Thank you. We would be glad to take your questions.

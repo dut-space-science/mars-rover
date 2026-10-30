@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exploratory Rover Team: Presentation Script</title>
+<style>
+  /* DUT Colours theme (see symposium_slide_plan.md section 3.2) */
+  :root {
+    --green: #137F36;
+    --dkgreen: #09401B;
+    --ltgreen: #92D050;
+    --gold: #D7B680;
+    --cream: #F7F0E3;
+    --red: #CE141A;
+    --slate: #44546A;
+    --grey: #E7E6E6;
+    --ink: #000;
+    --paper: #fff;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    margin: 0; background: var(--grey); color: var(--ink);
+    font-family: "Courier New", Courier, monospace; font-size: 12pt; line-height: 1.25;
+  }
+
+  /* ---------- cover ---------- */
+  .cover {
+    background: var(--paper); max-width: 210mm; margin: 0 auto; min-height: 297mm;
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+    text-align: center; padding: 25mm; break-after: page;
+  }
+  .cover h1 { font-size: 20pt; font-weight: 700; margin: 0 0 1.2em; }
+  .cover .line { margin: 0 0 2.4em; font-size: 14pt; }
+  .cover .line.small { font-size: 12pt; line-height: 1.6; }
+
+  /* ---------- script ---------- */
+  .script { background: var(--paper); max-width: 210mm; margin: 0 auto 14mm; padding: 22mm 25mm 22mm 38mm; }
+  .fade { text-transform: uppercase; margin: 0 0 1.6em; }
+  .fade.out { text-align: right; margin-top: 2.4em; }
+  .slug {
+    margin: 2.2em 0 .9em; text-transform: uppercase; font-weight: 700;
+    color: var(--dkgreen); border-bottom: 2px solid var(--gold); padding-bottom: 3px;
+    display: flex; justify-content: space-between; gap: 1em; break-after: avoid;
+  }
+  .slug .t { font-weight: 400; color: var(--slate); white-space: nowrap; }
+  .action { margin: 0 0 1em; }
+  .super { margin: 0 0 1em; }
+  .super b { color: var(--green); }
+  .char { margin: 1.1em 0 0; padding-left: 2.2in; text-transform: uppercase; color: var(--green); font-weight: 700; break-after: avoid; }
+  .paren { margin: 0; padding-left: 1.6in; max-width: 4.4in; font-style: italic; break-after: avoid; }
+  .paren::before { content: "("; } .paren::after { content: ")"; }
+  .dlg { margin: 0 0 .9em; padding-left: 1in; max-width: 4.5in; }
+  .trans { text-align: right; text-transform: uppercase; margin: 1.2em 0; color: var(--slate); }
+  .opt { color: var(--slate); }
+  .note { border-left: 4px solid var(--gold); background: var(--cream); padding: 6px 12px; margin: 0 0 1em; font-size: 10.5pt; }
+
+  .notes { font-family: Arial, Helvetica, sans-serif; font-size: 10.5pt; line-height: 1.5; }
+  .notes h2 { color: var(--dkgreen); font-size: 16pt; border-bottom: 3px solid var(--gold); padding-bottom: 4px; }
+  .notes li { margin-bottom: .45em; }
+  .notes code { background: var(--grey); padding: 0 4px; }
+
+  /* ---------- print ---------- */
+  @page { size: A4; margin: 0; }
+  @page script {
+    margin: 22mm 25mm 26mm 38mm;
+    @bottom-left { content: "Exploratory Rover Team  \00B7  DUT"; font: 8pt Arial, sans-serif; color: #44546A; }
+    @bottom-right { content: counter(page); font: 9pt "Courier New", monospace; color: #44546A; }
+  }
+  @media print {
+    body { background: none; }
+    .cover { max-width: none; min-height: 297mm; height: 297mm; }
+    .script { page: script; max-width: none; margin: 0; padding: 0; }
+  }
+  @media (max-width: 800px) {
+    .script { padding: 16px; } .cover { padding: 16px; }
+.char, .paren, .dlg { padding-left: 0; max-width: none; }
+    .char { padding-left: 25%; } .dlg { padding-left: 8%; }
+  }
+</style>
+</head>
+<body>
+
+<section class="cover">
+  <h1>EXPLORATORY ROVER TEAM</h1>
+  <p class="line">Symposium Presentation Script</p>
+  <p class="line small">5th Annual DUT-DSTI Space Science &amp; CNS Symposium<br>29 October 2026</p>
+  <p class="line small">Durban University of Technology<br>DUT Space Science and CNS Research Centre</p>
+  <p class="line small">Lungelo Dube &amp; Sipho Mokoena</p>
+</section>
+
+<main class="script">
+
+<p class="fade">FADE IN:</p>
+
+<!-- ================= ACT ONE: LUNGELO ================= -->
+
+<div class="slug"><span>INT. SYMPOSIUM HALL &ndash; DAY &ndash; SLIDE 1</span><span class="t">0:15</span></div>
+<p class="action">A full room. On the big screen, the DUT building in daylight, and across it the title: <b>5TH ANNUAL DUT-DSTI SPACE SCIENCE &amp; CNS SYMPOSIUM PRESENTATIONS</b>. Below, in smaller type: <b>29 October 2026</b>. And: <b>EXPLORATORY ROVER TEAM</b>.</p>
+<p class="action">LUNGELO steps to the lectern. SIPHO waits at the side.</p>
+<p class="char">Lungelo</p>
+<p class="dlg">Good morning, everyone. We are the Exploratory Rover Team from the Durban University of Technology, and we are glad to be here at the fifth annual Space Science and CNS Symposium.</p>
+<p class="dlg">Over the next ten minutes we will show you what we have built, what we learnt, and where we want to take it next.</p>
+
+<div class="slug"><span>INT. SYMPOSIUM HALL &ndash; SLIDE 2: THE DREAM</span><span class="t">0:40</span></div>
+<p class="action">CUT TO the screen: the rust-red surface of Mars. Three words run across it: <b>Moon &middot; Mars &middot; The Unknown</b>. Beneath them: <b>THE DREAM. We want to explore where humans can't yet.</b> A single line sits lower: <b>Curiosity killed the cat. Satisfaction brought it back, with nine lives.</b></p>
+<p class="char">Lungelo</p>
+<p class="dlg">It starts with a dream. We want to explore the Moon, Mars and the unknown. We want to go where humans cannot yet go.</p>
+<p class="dlg">There is an old saying that curiosity killed the cat. We prefer the second half: satisfaction brought it back, with nine lives. Every rebuild and every failed test on this project has cost us one of those lives.</p>
+<p class="paren">a beat</p>
+<p class="dlg">We have started this journey. This is where we are.</p>
+
+<div class="slug"><span>INT. SYMPOSIUM HALL &ndash; SLIDE 3: WE KNOW OURSELVES</span><span class="t">0:25</span></div>
+<p class="action">The screen turns DUT dark green. Two columns in white and gold. Left, <b>OUR WEAKNESSES</b>: Perfectionism, Scope creep, Slipping deadlines. Right, <b>WHAT THE COMPETITION GAVE US</b>: Fixed deadlines, Fixed scope, Exposure and recognition, A working MVP. The slide's title: <b>WHY CARS4MARS. We know ourselves.</b></p>
+<p class="char">Lungelo</p>
+<p class="dlg">So why did we enter Cars4Mars? Because we know ourselves. Students drift. We chase perfection, our scope creeps, and our deadlines slip.</p>
+<p class="dlg">So we built structure around our weaknesses. We borrowed a deadline from someone else. The competition gave us fixed deadlines, a fixed scope, exposure, and a working MVP.</p>
+<p class="paren">turning to Sipho; hand over</p>
+<p class="dlg">My colleague will take you through the competition and the rover.</p>
+
+<p class="trans">HAND OVER.</p>
+
+<!-- ================= ACT TWO: SIPHO ================= -->
+
+<div class="slug"><span>INT. SYMPOSIUM HALL &ndash; SLIDE 4: THE COMPETITION</span><span class="t">0:35</span></div>
+<p class="action">SIPHO takes the lectern. On screen, two panels. Left: <b>STAGE 1 &middot; ONLINE &ndash; Launch</b>, with Project Strategy Report, Final Design Report, Rover Demonstration Video, Final Online Presentation. Right: <b>STAGE 2 &middot; IN PERSON &ndash; Mars, 19 SEPT, SANSA, Hartebeesthoek</b>, with Mission 1: Traversal (remote driving over a Mars-like course) and Mission 2: AI and Autonomous (detect objects, navigate on its own).</p>
+<p class="char">Sipho</p>
+<p class="dlg">Cars4Mars is the African Rover Challenge, and it has two stages. The Launch stage was online: a strategy report, a final design report, a demonstration video and a presentation. Those reports forced real planning and scope control.</p>
+<p class="dlg">The Mars stage was in person at SANSA Hartebeesthoek on 19 September. Mission 1 was traversal: driving the rover remotely over a Mars-like course. Mission 2 was AI and autonomy: detect objects and navigate on its own.</p>
+<p class="paren">pointing at the tasks</p>
+<p class="dlg">Look at those tasks. Driving remotely, detecting objects and navigating alone are exactly what any exploration rover must do. They are also what a mine needs.</p>
+
+<div class="slug"><span>INT. SYMPOSIUM HALL &ndash; SLIDE 5: THE TEAM <span class="opt">(OPTIONAL)</span></span><span class="t">0:10</span></div>
+<p class="action">The words <b>One rover</b>, ringed by four disciplines: Mechanical (chassis and suspension), Power and Electronics (motor control and sensors), Software and AI (vision and autonomy), Marketing and Documentation (stakeholders and reports). Slide title: <b>A mission team in miniature.</b></p>
+<p class="char">Sipho</p>
+<p class="dlg">It took a multidisciplinary team: mechanical, power and electronics, software and AI, and documentation. Each discipline owns part of the machine and part of the story.</p>
+
+<div class="slug"><span>INT. SYMPOSIUM HALL &ndash; SLIDE 6: HERE IT IS</span><span class="t">0:45</span></div>
+<p class="action">A large photograph of the rover on the floor. Four numbered red markers sit on it, each with a short label: <b>1</b> 6-wheel independent drive, rocker-bogie inspired. <b>2</b> 80 m wireless control, with live camera. <b>3</b> AI object detection: hammer, tennis ball, traffic cone. <b>4</b> Onboard container for transporting objects.</p>
+<p class="char">Sipho</p>
+<p class="dlg">And here it is. One: six wheels with independent drive, on a rocker-bogie inspired suspension. Two: wireless control from up to 80 metres, with a live camera. Three: AI object detection for a hammer, a tennis ball and a traffic cone. Four: an onboard container for carrying objects.</p>
+<p class="paren">tapping marker 2</p>
+<p class="dlg">The point for you is the second one. The operator stays at a distance from the hazard.</p>
+
+<div class="slug"><span>INT. SYMPOSIUM HALL &ndash; SLIDE 7: BUILT BY US <span class="opt">(OPTIONAL)</span></span><span class="t">0:10</span></div>
+<p class="action">Three photographs side by side, from the team's own bench: <b>Wiring and electronics. Chassis build. Bench testing.</b> Under them: <b>Modular &middot; Repairable &middot; Fabricated in-house.</b> Slide title: <b>Designed, built and repaired by us.</b></p>
+<p class="char">Sipho</p>
+<p class="dlg">All of it was designed, built and repaired by us, in-house. It is modular, so when something breaks we can fix it.</p>
+
+<div class="slug"><span>INT. SYMPOSIUM HALL &ndash; SLIDE 8: WHAT WE DEMONSTRATED</span><span class="t">0:35</span></div>
+<p class="action">A photograph from the day. Caption: <b>Cars4Mars 2026 &middot; SANSA, 19 September.</b> Two blocks of text. <b>Mission 1 &middot; Traversal:</b> wireless drive from a web control app; live camera feed, up to 80 m. <b>Mission 2 &middot; AI and Autonomous:</b> detects a hammer, tennis ball and traffic cone; colour detection on the live camera stream. At the foot: <b>From a working prototype to a reliable rover.</b></p>
+<p class="char">Sipho</p>
+<p class="dlg">This is what we took to Hartebeesthoek. A web control app to drive the rover wirelessly, with a live camera feed up to 80 metres. For the AI mission, detection of the hammer, the tennis ball and the cone, plus colour detection on the live stream.</p>
+<p class="note"><b>Optional, only if the team agrees it:</b> one plain sentence on which tasks were and were not completed, and why. No victory lap and no apology.</p>
+<p class="dlg">We went from a working prototype toward a reliable rover. That is Phase 1.</p>
+
+<div class="slug"><span>INT. SYMPOSIUM HALL &ndash; SLIDE 9: WHAT WE LEARNT</span><span class="t">0:45</span></div>
+<p class="action">Three numbered cards fill the screen. <b>01 System reliability.</b> <b>02 Integration and testing.</b> <b>03 Scope and project management.</b> At the foot, in gold: <b>Which brings us to&hellip;</b></p>
+<p class="char">Sipho</p>
+<p class="dlg">We learnt that a promising design must be backed by reliable execution. Three lessons.</p>
+<p class="dlg">Reliability: our services now restart on their own and a WiFi watchdog keeps the link up, so one fault does not end a run.</p>
+<p class="dlg">Integration and testing: our control app only broke on a real phone, and the software and firmware had to agree a written serial protocol.</p>
+<p class="dlg">Scope: we dropped the joystick for simple drive buttons, and trimmed detection settings so we could ship on time.</p>
+<p class="dlg">Which brings us to what is next.</p>
+
+<p class="trans">CUT TO:</p>
+
+<div class="slug"><span>INT. SYMPOSIUM HALL &ndash; SLIDE 10: DIFFERENT PLANET, SAME PROBLEM</span><span class="t">0:35</span></div>
+<p class="action">A new section opens: <b>NEXT PHASE AND THE ASK.</b> Two columns, <b>ON MARS</b> and <b>IN A MINE</b>, mirror each other line for line. Unknown, unmapped terrain / Unsurveyed tunnels and pit walls. Operator far from the rover / Operator stays outside the hazard. Detect objects, navigate alone / Spot hazards without sending a person. Below: <b>A student-built prototype today, with potential for inspection and surveying.</b></p>
+<p class="char">Sipho</p>
+<p class="dlg">A Mars rover has to explore terrain nobody has mapped. It is driven from far away. It has to spot things on its own.</p>
+<p class="dlg">A mine has the same three problems: tunnels and pit walls that are unsurveyed, hazards a person should not stand next to, and areas that are slow or unsafe to reach.</p>
+<p class="paren">level, direct</p>
+<p class="dlg">We want to be straight with you. We are a student prototype with potential for inspection and surveying. We are not a proven mining solution. That is exactly why Phase 1 is about reliability and testing.</p>
+
+<div class="slug"><span>INT. SYMPOSIUM HALL &ndash; SLIDE 11: WHERE PEOPLE SHOULD NOT HAVE TO GO</span><span class="t">0:35</span></div>
+<p class="action">The open-pit mine, wide and silent. Over it, three lines: <b>Tunnels and stopes that need inspection. Pit walls and stockpiles to survey. Ground that is unstable or unsafe to enter.</b> And one very large number in DUT red: <b>42</b>. Beside it: <b>lives lost on South African mines in 2024: the lowest on record, and still 42.</b> A small source line: <i>Dept of Mineral and Petroleum Resources, 2024 statistics (SAnews).</i></p>
+<p class="char">Sipho</p>
+<p class="paren">to the room</p>
+<p class="dlg">How much of your inspection work still needs a person in a hazardous space?</p>
+<p class="action">A pause. SIPHO lets the question hang.</p>
+<p class="char">Sipho <span style="font-weight:400">(cont'd)</span></p>
+<p class="dlg">Tunnels and stopes that need inspection. Pit walls and stockpiles to survey. Ground that is unstable or unsafe to enter.</p>
+<p class="dlg">In 2024, 42 people lost their lives on South African mines. That is the lowest on record, and it is still 42. We are not saying a rover would have changed that. We are saying this is where people should not have to go.</p>
+
+<p class="trans">SMASH CUT TO:</p>
+
+<div class="slug"><span>INT. SYMPOSIUM HALL &ndash; SLIDE 12: ROVER 2.0 (VIDEO)</span><span class="t">0:50 + VIDEO</span></div>
+<p class="action">A tag appears in the corner: <b>Design concept.</b> SIPHO presses play. The hall goes quiet. For ten seconds the video runs alone: a rover with <b>six sprung wheels</b>, a <b>sampling arm</b> with sample containers on deck, a <b>sensor mast</b> carrying cameras and a dish antenna, and <b>deployable solar panels</b>. Four numbered markers label them.</p>
+<p class="paren">after ten seconds, over the video</p>
+<p class="char">Sipho</p>
+<p class="dlg">This is Rover 2.0. Six sprung wheels for rough ground. A sampling arm with containers on deck. A sensor mast with cameras and a dish antenna. Deployable solar panels for longer missions.</p>
+<p class="dlg">Several of these decisions come straight from the lessons we just told you about.</p>
+<p class="note"><b>Team to agree beforehand:</b> two or three design decisions to link to the lessons on slide 9. Stop the video when the points are made.</p>
+<p class="dlg">To be clear: this is designed, not yet built.</p>
+<p class="action">On the slide, beneath the video: <b>Rover 2.0: designed, ready to build.</b></p>
+
+<div class="slug"><span>INT. SYMPOSIUM HALL &ndash; SLIDE 13: THREE PHASES</span><span class="t">0:45</span></div>
+<p class="action">Three steps rise left to right, each a different DUT colour: <b>PHASE 1, Build and validate</b> (green). <b>PHASE 2, Remote inspection and surveying</b> (teal). <b>PHASE 3, Sampling</b> (gold). A line across the foot of the slide: <b>Each phase ends with a field test before the next begins.</b></p>
+<p class="char">Sipho</p>
+<p class="dlg">Here is how we get there, in three phases, each earning the next.</p>
+<p class="dlg">Phase 1: build and validate. Build Rover 2.0 in stages, with reliable drive and power, stronger remote control, better AI and navigation, and realistic field testing.</p>
+<p class="dlg">Phase 2: remote inspection and surveying, with mapping and sensing, and extended missions.</p>
+<p class="dlg">Phase 3: sampling, with sampling tools and a composition sensor.</p>
+<p class="dlg">Each phase ends with a field test before the next begins. Phase 1 is a low-risk, clearly measurable step.</p>
+
+<div class="slug"><span>INT. SYMPOSIUM HALL &ndash; SLIDE 14: THE PATH FROM HERE</span><span class="t">0:25</span></div>
+<p class="action">A timeline with gold milestone dots: Phase 1, Phase 2, Phase 3, each closing at <b>Field trials</b>. Two branches from one trunk: <b>Space</b> (exploration and prospecting) and <b>Earth</b> (remote inspection and surveying), joined by a shared core: <b>Rugged mobility &middot; autonomy &middot; remote operation &middot; sensing.</b> A small line: <b>A student-built prototype. Pilot data will validate the next claims.</b></p>
+<p class="char">Sipho</p>
+<p class="dlg">The same rugged mobility, autonomy, remote operation and sensing serves two worlds: exploration in space, and remote inspection and surveying on Earth.</p>
+<p class="dlg">We will keep the claim small. Pilot data will validate the next claims. And we will keep the deadline discipline we learnt on slide 3.</p>
+
+<div class="slug"><span>INT. SYMPOSIUM HALL &ndash; SLIDE 15: WHAT SUPPORT BUILDS FIRST</span><span class="t">0:45</span></div>
+<p class="action">The headline: <b>In-kind support moves the build.</b> Five numbered cards: <b>1</b> Working tools (soldering, measuring and hand tools). <b>2</b> Lab and workshop space (a bench, storage and a charging area). <b>3</b> 3D printing (a printer and filament for parts and spares). <b>4</b> Compute and sensors (cameras, boards and sensors for Rover 2.0). <b>5</b> A test ground (rough terrain to drive and detect on).</p>
+<p class="char">Sipho</p>
+<p class="dlg">So what do we need first? Not cash. Working tools, space and materials.</p>
+<p class="dlg">Working tools: soldering, measuring and hand tools. A lab and workshop space: a bench, storage and a charging area. 3D printing: a printer and filament for parts and spares. Compute and sensors: cameras, boards and sensors for Rover 2.0. And a test ground: rough terrain to drive and detect on.</p>
+
+<div class="slug"><span>INT. SYMPOSIUM HALL &ndash; SLIDE 16: RESEARCH THAT GROWS</span><span class="t">0:35</span></div>
+<p class="action">Five research threads, each with a one-line description: <b>Robotic arm</b> (sampling arm for Phase 3). <b>Map navigation</b> (mapping and autonomy for Phase 2). <b>Smart energy management</b> (longer missions on solar and battery power). <b>Local server (Sovren)</b> (data collected and kept on our own network). <b>RF communication</b> (a stronger control link, with our lecturers' expertise). Slide title: <b>Research that grows with the rover.</b></p>
+<p class="char">Sipho</p>
+<p class="dlg">This work is also research, and students are already working on parts of it. A robotic arm for Phase 3 sampling. Map navigation for Phase 2. Smart energy management for longer missions on solar and battery. A local server, Sovren, so data stays on our own network. And RF communication, a stronger control link than today's 80 metres, with our lecturers' expertise.</p>
+<p class="paren">to the room, an open invitation</p>
+<p class="dlg">If you work in any of these areas, please come and talk to us.</p>
+
+<div class="slug"><span>INT. SYMPOSIUM HALL &ndash; SLIDE 17: CLOSE</span><span class="t">0:20</span></div>
+<p class="action">The dark green slide. Behind the text, Mars again, the picture from the opening. The closing line in large type: <b>Let us build South Africa's next rover, and the tools for safer exploration, together.</b> Below it: <b>DUT Space Science and CNS Research Centre</b> and the team's contact details.</p>
+<p class="char">Sipho</p>
+<p class="dlg">Let us build South Africa's next rover, and the tools for safer exploration, together.</p>
+<p class="action"><i>Pause.</i></p>
+<p class="char">Sipho <span style="font-weight:400">(cont'd)</span></p>
+<p class="dlg">You can reach us at the DUT Space Science and CNS Research Centre. Thank you. We would be glad to take your questions.</p>
+
+<div class="slug"><span>INT. SYMPOSIUM HALL &ndash; SLIDE 18: THANK YOU</span><span class="t">Q&amp;A</span></div>
+<p class="action">The words <b>Thank You</b> over the DUT building. The slide stays up. LUNGELO and SIPHO step forward, side by side, and wait for the first question.</p>
+
+<p class="fade out">FADE OUT.</p>
+<p class="action" style="text-align:center; margin-top:2em;"><b>THE END</b></p>
+
+</main>
+
+
+</body>
+</html>
